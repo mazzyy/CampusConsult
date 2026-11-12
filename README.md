@@ -4,6 +4,8 @@
 
 **CampusConsul helps students search universities, compare programs, and manage their application journey in Germany with AI-powered support.**
 
+**Live:** [uniadvisorai.com](https://uniadvisorai.com)
+
 [![React](https://img.shields.io/badge/React-18.2-61DAFB?logo=react&logoColor=white)](https://reactjs.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.109-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-GPT--4-FF6F00?logo=openai&logoColor=white)](https://azure.microsoft.com/en-us/products/ai-services/openai-service)
@@ -959,8 +961,8 @@ All endpoints are prefixed with `/api` unless otherwise noted.
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/your-repo/CampusConsul.git
-cd CampusConsul
+git clone https://github.com/mazzyy/CampusConsult.git
+cd CampusConsult
 ```
 
 ### 2. Backend Setup
